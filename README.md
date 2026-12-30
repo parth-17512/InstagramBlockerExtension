@@ -6,6 +6,20 @@ A lightweight, read-only Chrome Manifest V3 extension that limits **Instagram (`
 
 ---
 
+## Coding Platforms Used (Deep-ML & Deep-Agnt)
+
+This extension pairs productive friction with two focused AI/ML practice platforms. Whether you're an **aspiring AI/ML engineer** building fundamentals or a **senior AI/ML engineer** sharpening your understanding of how production systems actually work under the hood, both platforms are great places to practice:
+
+- **[Deep-ML](https://www.deep-ml.com)** — Hands-on machine learning and deep learning coding problems focused on implementing core math, algorithms, and model components from scratch (rather than just calling high-level libraries).
+- **[Deep-Agnt](https://deep-agnt.com/problems)** — Focused coding problems around AI agents, LLM workflows, and modern applied AI system building.
+
+### Required Setup on Both Platforms
+1. Create a free account on **[Deep-ML](https://www.deep-ml.com)** and/or **[Deep-Agnt](https://deep-agnt.com/problems)**.
+2. Connect your GitHub account in their settings and **enable the auto-push feature**, so every solved problem is automatically committed and pushed to your GitHub repository.
+3. Put those repository name(s) in `config.js` so this extension can automatically verify your new commits and unlock your 5-minute Instagram bonus.
+
+---
+
 ## Folder Structure
 
 ```text
