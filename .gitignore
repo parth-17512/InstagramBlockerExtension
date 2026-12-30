@@ -1,0 +1,2 @@
+# Keep centralized config out of git because it may contain a GitHub token
+config.js

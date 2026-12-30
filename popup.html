@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Weekly Blocker</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <header class="header">
+        <span class="title">Instagram Blocker</span>
+        <span class="pill" id="status-pill">Active</span>
+      </header>
+
+      <section class="main-stat">
+        <span class="stat-label" id="stat-label">Weekly Remaining</span>
+        <div class="stat-value" id="stat-value">30:00</div>
+        <span class="stat-sub" id="stat-sub">of 30:00 weekly budget</span>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </section>
+
+      <section class="challenge-card" id="challenge-card" hidden>
+        <div class="challenge-title">Challenge In Progress</div>
+        <div class="challenge-detail" id="challenge-detail">Started: --</div>
+      </section>
+
+      <footer class="footer">
+        <span id="redeemed-count">Redeemed commits: 0</span>
+        <span class="readonly-tag">Read-only</span>
+      </footer>
+    </main>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Instagram Weekly Blocker",
+  "version": "0.1.0",
+  "description": "Limits Instagram usage to 30 minutes per week, with 5-minute bonus unlocks earned via Deep-ML / Deep-Agnt GitHub commits.",
+  "permissions": [
+    "storage",
+    "tabs",
+    "alarms",
+    "idle",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.instagram.com/*",
+    "https://api.github.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Instagram Weekly Blocker"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["blocked.html"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

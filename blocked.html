@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Instagram Blocked — Weekly Limit Reached</title>
+    <link rel="stylesheet" href="blocked.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <span class="badge" id="status-badge">Blocked</span>
+        <h1 id="headline">Weekly Instagram Budget Used Up</h1>
+        <p class="subtitle" id="subtext">
+          You have used your 30-minute weekly allowance for Instagram. It will
+          automatically unlock on Monday at 00:00 local time.
+        </p>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-label">Weekly Usage</span>
+            <span class="stat-value" id="usage-display">30:00 / 30:00</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-label">Next Weekly Reset</span>
+            <span class="stat-value" id="reset-countdown">--d --h --m --s</span>
+          </div>
+        </div>
+
+        <div class="unlocked-actions" id="unlocked-actions" hidden>
+          <a
+            id="btn-open-instagram"
+            class="btn btn-primary btn-full"
+            href="https://www.instagram.com"
+          >
+            Return to Instagram
+          </a>
+        </div>
+
+        <div class="challenge-box" id="challenge-box">
+          <h2>Need 5 More Minutes?</h2>
+          <p class="challenge-desc" id="challenge-desc">
+            Solve <strong>5 coding/ML problems</strong> on Deep-ML or Deep-Agnt
+            and push your solutions to GitHub to earn a 5-minute bonus unlock.
+          </p>
+
+          <!-- Idle view: no challenge started yet -->
+          <div id="challenge-idle-view">
+            <button id="btn-start-challenge" class="btn btn-primary btn-full" type="button">
+              Start 5-Question Unlock Challenge
+            </button>
+          </div>
+
+          <!-- Active view: challenge in progress -->
+          <div id="challenge-active-view" class="challenge-active-panel" hidden>
+            <div class="challenge-meta">
+              <span class="challenge-pill">Challenge Active</span>
+              <span class="challenge-start-time" id="challenge-start-display">
+                Started: --
+              </span>
+            </div>
+            <button id="btn-verify-challenge" class="btn btn-success btn-full" type="button">
+              Verify 5 Commits &amp; Unlock 5 Min
+            </button>
+            <button id="btn-restart-challenge" class="btn btn-ghost btn-small" type="button">
+              Restart Challenge Timestamp
+            </button>
+          </div>
+
+          <div id="verify-feedback" class="feedback-box" role="status" hidden></div>
+
+          <div class="quick-links">
+            <span class="quick-links-label">Quick links:</span>
+            <a
+              id="btn-deep-ml"
+              class="btn btn-secondary btn-small"
+              href="https://www.deep-ml.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Deep-ML
+            </a>
+            <a
+              id="btn-deep-agnt"
+              class="btn btn-secondary btn-small"
+              href="https://deep-agnt.com/problems"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Open Deep-Agnt
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="blocked.js"></script>
+  </body>
+</html>
